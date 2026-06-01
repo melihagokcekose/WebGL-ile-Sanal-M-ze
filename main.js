@@ -1679,9 +1679,7 @@ createArtifactDisplay({
 /*IŞIKLARI BAŞLAT*/
 updateLights();
 
-/* --------------------------------------------------
-   MÜZİK KONTROLLERİ
--------------------------------------------------- */
+/*MÜZİK KONTROLLERİ*/
 musicToggleButton.addEventListener("click", async () => {
     try {
         if (bgMusic.paused) {
@@ -1871,9 +1869,7 @@ if (!checkCollision(newPos)) {
     camera.position.y = THREE.MathUtils.clamp(camera.position.y, 1.4, 3.0);
 }
 
-/* --------------------------------------------------
-   RESPONSIVE
--------------------------------------------------- */
+/*RESPONSIVE*/
 window.addEventListener("resize", () => {
     camera.aspect = window.innerWidth / window.innerHeight;
     camera.updateProjectionMatrix();
