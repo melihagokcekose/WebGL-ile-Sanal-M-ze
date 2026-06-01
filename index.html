@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sanal Müze</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div id="infoPanel">
+        <h2 id="objectTitle">Sanal Müze</h2>
+        <p id="objectDescription">
+            Müzeye dış kapıdan giriş yapabilir, eserleri inceleyebilir ve üzerlerine tıklayarak bilgi alabilirsiniz.
+        </p>
+    </div>
+
+    <div id="controls">
+        <button id="doorButton">Kapıyı Aç / Kapat</button>
+        <button id="lightUpButton">Işığı Arttır</button>
+        <button id="lightDownButton">Işığı Azalt</button>
+        <button id="musicToggleButton">Müziği Başlat</button>
+        <button id="musicVolumeUpButton">Müzik +</button>
+        <button id="musicVolumeDownButton">Müzik -</button>
+
+        <div id="statusArea">
+            <p>Işık Seviyesi: <span id="lightValue">1.4</span></p>
+            <p>Müzik Ses Seviyesi: <span id="musicValue">0.25</span></p>
+        </div>
+    </div>
+
+    <div id="helpText">
+        W A S D: Hareket | Q / E: Aşağı / Yukarı | Sol tık + fare: Kamerayı döndür | Eserlere tıkla
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="museum-music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
